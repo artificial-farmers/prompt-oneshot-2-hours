@@ -1,0 +1,48 @@
+/* Meridian Design System — base styles
+ * §2 Color, §3 Typography, §9 Accessibility
+ */
+
+:root {
+  --bg: #fafaf7;
+  --surface: #ffffff;
+  --ink: #0e1a14;
+  --ink-soft: #5a6862;
+  --line: #e4e6e0;
+  --sage: #2d5a3d;
+  --sage-soft: #d8e4dc;
+  --sage-light: #8fc8a4;
+  --mint: #ecf3ee;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::selection {
+  background: var(--mint);
+  color: var(--ink);
+}
